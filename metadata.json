@@ -1,0 +1,5 @@
+{
+  "name": "Naik Amaal",
+  "description": "Private, offline-first Salah, Quran, Zakat, fasting, and Islamic knowledge companion.",
+  "requestFramePermissions": ["geolocation"]
+}

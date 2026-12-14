@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "description": "Offline Quran content exported from the supplied QuranDB.db.",
+  "files": [
+    {
+      "path": "chunk-01.json",
+      "bytes": 2701760,
+      "surahIds": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "chunk-02.json",
+      "bytes": 3647194,
+      "surahIds": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "path": "chunk-03.json",
+      "bytes": 3593133,
+      "surahIds": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "path": "chunk-04.json",
+      "bytes": 3510923,
+      "surahIds": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "path": "chunk-05.json",
+      "bytes": 3626889,
+      "surahIds": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "path": "chunk-06.json",
+      "bytes": 3651110,
+      "surahIds": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ]
+    },
+    {
+      "path": "chunk-07.json",
+      "bytes": 3648437,
+      "surahIds": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94
+      ]
+    },
+    {
+      "path": "chunk-08.json",
+      "bytes": 368164,
+      "surahIds": [
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114
+      ]
+    }
+  ],
+  "translationTypes": {
+    "1": "Kanz-ul-Iman (Urdu)",
+    "2": "Kanz-ul-Irfan (Urdu)",
+    "3": "Kanz-ul-Iman (English)",
+    "8": "Kanz-ul-Irfan (English)"
+  },
+  "tafseerTypes": {
+    "3": "Sirat-ul-Jinan (Urdu)"
+  },
+  "notes": [
+    "Preserves internal ayah IDs; do not assume ID equals conventional surah:ayah numbering.",
+    "Some internal records are structural (for example ayah number 0) and should not be rendered as ordinary verses.",
+    "Sirat-ul-Jinan HTML was converted to plain text; original visual formatting is not preserved.",
+    "The source has a small number of empty translation entries; these are preserved as empty strings."
+  ]
+}
